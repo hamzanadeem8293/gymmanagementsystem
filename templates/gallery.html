@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Gallery</h2>
+<div class="row">
+    <div class="col-md-4"><img src="{{ url_for('static', filename='images/gym1.jpg') }}" class="img-fluid rounded mb-3"></div>
+    <div class="col-md-4"><img src="{{ url_for('static', filename='images/gym2.jpg') }}" class="img-fluid rounded mb-3"></div>
+    <div class="col-md-4"><img src="{{ url_for('static', filename='images/gym3.jpg') }}" class="img-fluid rounded mb-3"></div>
+    <div class="col-md-4"><img src="{{ url_for('static', filename='images/gym4.jpg') }}" class="img-fluid rounded mb-3"></div>
+    <div class="col-md-4"><img src="{{ url_for('static', filename='images/gym5.jpg') }}" class="img-fluid rounded mb-3"></div>
+    <div class="col-md-4"><img src="{{ url_for('static', filename='images/gym6.jpg') }}" class="img-fluid rounded mb-3"></div>
+    <div class="col-md-4"><img src="{{ url_for('static', filename='images/gym7.jpg') }}" class="img-fluid rounded mb-3"></div>
+    <div class="col-md-4"><img src="{{ url_for('static', filename='images/gym8.jpg') }}" class="img-fluid rounded mb-3"></div>
+</div>
+{% endblock %}

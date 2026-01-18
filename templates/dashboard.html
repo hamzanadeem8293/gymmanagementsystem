@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Dashboard</h2>
+<div class="row text-dark">
+    <div class="col-md-3">
+        <div class="card mb-3">
+            <div class="card-body">
+                <h5>Total Members</h5>
+                <p>{{ total_members }}</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card mb-3">
+            <div class="card-body">
+                <h5>Total Trainers</h5>
+                <p>{{ total_trainers }}</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card mb-3">
+            <div class="card-body">
+                <h5>Total Payments</h5>
+                <p>${{ total_payments }}</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

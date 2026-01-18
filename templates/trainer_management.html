@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Trainer Management</h2>
+<form method="POST" class="mb-3">
+    <input type="text" name="name" placeholder="Trainer Name" class="form-control mb-2" required>
+    <input type="text" name="specialty" placeholder="Specialty" class="form-control mb-2" required>
+    <button type="submit" class="btn btn-primary">Add Trainer</button>
+</form>
+
+<h4>All Trainers</h4>
+<ul>
+    {% for trainer in trainers %}
+        <li>{{ trainer.name }} - {{ trainer.specialty }}</li>
+    {% endfor %}
+</ul>
+{% endblock %}

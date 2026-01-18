@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Attendance Tracking</h2>
+<form method="POST" class="mb-3">
+    <input type="text" name="member_name" placeholder="Member Name" class="form-control mb-2" required>
+    <select name="status" class="form-select mb-2">
+        <option value="Present">Present</option>
+        <option value="Absent">Absent</option>
+    </select>
+    <button type="submit" class="btn btn-primary">Mark Attendance</button>
+</form>
+
+<h4>Attendance Records</h4>
+<ul>
+    {% for member in members %}
+        <li>{{ member.name }} - {{ member.status }}</li>
+    {% endfor %}
+</ul>
+{% endblock %}
+{% extends "base.html" %}
+{% block content %}
+<h2>Attendance Tracking</h2>
+<form method="POST" class="mb-3">
+    <input type="text" name="member_name" placeholder="Member Name" class="form-control mb-2" required>
+    <select name="status" class="form-select mb-2">
+        <option value="Present">Present</option>
+        <option value="Absent">Absent</option>
+    </select>
+    <button type="submit" class="btn btn-primary">Mark Attendance</button>
+</form>
+
+<h4>Attendance Records</h4>
+<ul>
+    {% for member in members %}
+        <li>{{ member.name }} - {{ member.status }}</li>
+    {% endfor %}
+</ul>
+{% endblock %}
